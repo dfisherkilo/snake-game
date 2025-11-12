@@ -2,7 +2,12 @@
 
 A sleek, modern implementation of the classic Snake game with a red/black/chrome aesthetic.
 
-![Snake Game Preview](preview.png)
+## 🎮 Play Now
+
+**GitHub Pages**: [https://dfisherkilo.github.io/snake-game/](https://dfisherkilo.github.io/snake-game/)
+
+*Note: Enable GitHub Pages in your repository settings if the above link doesn't work:*
+- Go to Settings → Pages → Deploy from branch → main
 
 ## Features
 
